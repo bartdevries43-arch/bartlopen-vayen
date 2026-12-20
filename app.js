@@ -127,7 +127,7 @@ const PLAN = [
     za({ zone: "lang", km: 5, kind: "Langere duurloop", title: "5 km ontspannen", goal: "Bijkomen van je 10 km", blocks: [
       "5 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 2, dates: "21–27 sep", phase: "Fase 1 · Bijkomen en basis", sessions: [
@@ -140,7 +140,7 @@ const PLAN = [
     za({ zone: "lang", km: 6, kind: "Langere duurloop", title: "6 km rustig", goal: "Basis terugpakken", blocks: [
       "6 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 3, dates: "28 sep–4 okt", phase: "Fase 1 · Bijkomen en basis", sessions: [
@@ -153,7 +153,7 @@ const PLAN = [
     za({ zone: "lang", km: 7, kind: "Langere duurloop", title: "7 km rustig", goal: "Fase 1 afsluiten", blocks: [
       "7 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 4, dates: "5–11 okt", phase: "Fase 2 · Sneller op 5 km", recovery: true, sessions: [
@@ -165,7 +165,7 @@ const PLAN = [
     za({ zone: "lang", km: 5, kind: "Langere duurloop", title: "5 km ontspannen", goal: "Opladen voor het snelheidswerk", blocks: [
       "5 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 5, dates: "12–18 okt", phase: "Fase 2 · Sneller op 5 km", sessions: [
@@ -179,7 +179,7 @@ const PLAN = [
       "6 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
       "Laatste 1,5 km iets vlotter, rond 6:30/km, als het goed voelt",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 6, dates: "19–25 okt", phase: "Fase 2 · Sneller op 5 km", sessions: [
@@ -192,7 +192,7 @@ const PLAN = [
     za({ zone: "lang", km: 7, kind: "Langere duurloop", title: "7 km rustig", goal: "Fris naar je tijdrit", blocks: [
       "7 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 7, dates: "26 okt–1 nov", phase: "Fase 2 · Sneller op 5 km", tuneup: true, raceLabel: "⏱️ Tijdrit · 5 km", tuneupTag: "5 km tijdrit", sessions: [
@@ -220,7 +220,7 @@ const PLAN = [
     za({ zone: "lang", km: 6, kind: "Langere duurloop", title: "6 km ontspannen", goal: "Rustig weer opbouwen", blocks: [
       "6 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 9, dates: "9–15 nov", phase: "Fase 3 · Afstand terug opbouwen", tuneup: true, tuneupTag: "Zevenheuvelennacht", raceLabel: "🏁 Zevenheuvelennacht · 7 km", raceSub: "Zevenheuvelennacht 7 km · zaterdagavond 14 november", sessions: [
@@ -249,7 +249,7 @@ const PLAN = [
     za({ zone: "lang", km: 8, kind: "Langere duurloop", title: "8 km rustig", goal: "Nieuwe langste van dit blok", blocks: [
       "8 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 11, dates: "23–29 nov", phase: "Fase 3 · Afstand terug opbouwen", recovery: true, sessions: [
@@ -261,7 +261,7 @@ const PLAN = [
     za({ zone: "lang", km: 6, kind: "Langere duurloop", title: "6 km ontspannen", goal: "Bijtanken", blocks: [
       "6 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 12, dates: "30 nov–6 dec", phase: "Fase 4 · Naar 10 km in 1:05", sessions: [
@@ -274,7 +274,7 @@ const PLAN = [
     za({ zone: "lang", km: 9, kind: "Langere duurloop", title: "9 km rustig", goal: "Bijna de tien", blocks: [
       "9 km rustig op 7:10–7:50/km",
       "Rustig starten, het gaat om de afstand",
-      "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak",
+      "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak",
     ] }),
   ]},
   { week: 13, dates: "7–13 dec", phase: "Fase 4 · Naar 10 km in 1:05", sessions: [
@@ -313,20 +313,20 @@ const PLAN = [
      9 km, rustweken 15, 19 en 23. Snelle stukjes op gras. Sluit af met een 5 km
      testloop op za 13 maart 2027 (doel: onder de 30). */
   { week: 15, dates: "21–27 dec", phase: "Fase 5 · Bijkomen na je 10 km", recovery: true, sessions: [
-    ma({ zone: "herstel", km: 3, kind: "Heel rustig", title: "3 km heel rustig", goal: "Bijkomen van je 10 km", why: "Je hebt net 10 km gelopen, knap! Deze week doe je het heel rustig aan, zodat je benen en knieën kunnen herstellen. Kerstvakantie, geniet ervan.", blocks: ["3 km heel rustig, langzamer dan 7:45/km", "Dit mag traag voelen, dat is de bedoeling"] }),
-    za({ zone: "duur", km: 5, kind: "Rustige duurloop", title: "5 km rustig", goal: "Tweede kerstdag: lekker lopen 🎄", blocks: ["5 km rustig op 6:55–7:35/km", "Kletstempo: je moet kunnen praten", "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak"] }),
+    ma({ zone: "herstel", km: 3, kind: "Heel rustig", title: "3 km heel rustig", goal: "Bijkomen van je 10 km", why: "Je hebt net 10 km gelopen, knap! Deze week doe je het heel rustig aan, zodat je benen en knieën kunnen herstellen. Het is kerstvakantie, dus geniet ervan.", blocks: ["3 km heel rustig, langzamer dan 7:45/km", "Dit mag traag voelen, dat is de bedoeling"] }),
+    za({ zone: "duur", km: 5, kind: "Rustige duurloop", title: "5 km rustig", goal: "Tweede kerstdag: lekker lopen 🎄", blocks: ["5 km rustig op 6:55–7:35/km", "Kletstempo: je moet kunnen praten", "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak"] }),
   ]},
   { week: 16, dates: "28 dec–3 jan", phase: "Fase 6 · Lekker blijven lopen", sessions: [
     ma({ zone: "interval", km: 4, kind: "Speels & snel", title: "6× 30 sec vlot op gras", goal: "Speels het jaar uit", blocks: ["1,5 km rustig inlopen", "6× 30 sec vlot op 5:30–5:50/km op gras of een zacht pad, met 1,5 min rustig joggen ertussen", "Vlot is niet hetzelfde als sprinten", "Rustig uitlopen tot je op 4 km zit"] }),
-    za({ zone: "lang", km: 6, kind: "Langere duurloop", title: "6 km rustig", goal: "Je eerste loop van 2027", blocks: ["6 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak"] }),
+    za({ zone: "lang", km: 6, kind: "Langere duurloop", title: "6 km rustig", goal: "Je eerste loop van 2027", blocks: ["6 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak"] }),
   ]},
   { week: 17, dates: "4–10 jan", phase: "Fase 6 · Lekker blijven lopen", sessions: [
     ma({ zone: "tempo", km: 4.5, kind: "Speels & snel", title: "3× 3 min vlot", goal: "Lekker doorlopen", blocks: ["1 km rustig inlopen", "3× 3 min vlot op 6:10–6:30/km, met 2 min rustig joggen ertussen", "Rustig uitlopen tot je op 4,5 km zit"] }),
-    za({ zone: "lang", km: 7, kind: "Langere duurloop", title: "7 km rustig", goal: "Weer wat langer", blocks: ["7 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak"] }),
+    za({ zone: "lang", km: 7, kind: "Langere duurloop", title: "7 km rustig", goal: "Weer wat langer", blocks: ["7 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak"] }),
   ]},
   { week: 18, dates: "11–17 jan", phase: "Fase 6 · Lekker blijven lopen", sessions: [
     ma({ zone: "interval", km: 4, kind: "Speels & snel", title: "8× 30 sec vlot op gras", goal: "Snelle voeten", blocks: ["1,5 km rustig inlopen", "8× 30 sec vlot op 5:30–5:50/km op gras of een zacht pad, met 1,5 min rustig joggen ertussen", "Rustig uitlopen tot je op 4 km zit"] }),
-    za({ zone: "lang", km: 7, kind: "Langere duurloop", title: "7 km, laatste km vlotter", goal: "Sterk eindigen", blocks: ["6 km rustig op 7:10–7:50/km", "Laatste km iets vlotter, rond 6:45/km, als het lekker gaat", "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak"] }),
+    za({ zone: "lang", km: 7, kind: "Langere duurloop", title: "7 km, laatste km vlotter", goal: "Sterk eindigen", blocks: ["6 km rustig op 7:10–7:50/km", "Laatste km iets vlotter, rond 6:45/km, als het lekker gaat", "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak"] }),
   ]},
   { week: 19, dates: "18–24 jan", phase: "Fase 6 · Lekker blijven lopen", recovery: true, sessions: [
     ma({ zone: "herstel", km: 3, kind: "Heel rustig", title: "Rustige week", goal: "Opladen", blocks: ["3 km heel rustig, langzamer dan 7:45/km", "Perfect als je knieën wat gemopperd hebben"] }),
@@ -334,15 +334,15 @@ const PLAN = [
   ]},
   { week: 20, dates: "25–31 jan", phase: "Fase 7 · Sneller op 5 km", sessions: [
     ma({ zone: "tempo", km: 5, kind: "Speels & snel", title: "2× 5 min vlot", goal: "Langer vlot blijven", blocks: ["1 km rustig inlopen", "2× 5 min vlot op 6:10–6:30/km, met 3 min rustig joggen ertussen", "Rustig uitlopen tot je op 5 km zit"] }),
-    za({ zone: "lang", km: 8, kind: "Langere duurloop", title: "8 km rustig", goal: "Langere duurloop", blocks: ["8 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak"] }),
+    za({ zone: "lang", km: 8, kind: "Langere duurloop", title: "8 km rustig", goal: "Langere duurloop", blocks: ["8 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak"] }),
   ]},
   { week: 21, dates: "1–7 feb", phase: "Fase 7 · Sneller op 5 km", sessions: [
     ma({ zone: "interval", km: 4.5, kind: "Speels & snel", title: "6× 1 min snel", goal: "Sneller worden", blocks: ["1,5 km rustig inlopen", "6× 1 min op 5:40–5:55/km, met 1,5 min rustig joggen ertussen", "Op gras of een zacht pad als het kan", "Rustig uitlopen tot je op 4,5 km zit"] }),
-    za({ zone: "lang", km: 8, kind: "Langere duurloop", title: "8 km rustig", goal: "Je basis", blocks: ["8 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak"] }),
+    za({ zone: "lang", km: 8, kind: "Langere duurloop", title: "8 km rustig", goal: "Je basis", blocks: ["8 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak"] }),
   ]},
   { week: 22, dates: "8–14 feb", phase: "Fase 7 · Sneller op 5 km", sessions: [
-    ma({ zone: "doel", km: 5, kind: "Doeltempo", title: "3× 1 km op 6:00", goal: "Voelen hoe 5 km onder de 30 voelt", blocks: ["1 km rustig inlopen", "3× 1 km op 6:00/km, met 2,5 min rustig joggen ertussen", "Dit is precies je 5 km-doeltempo", "Rustig uitlopen tot je op 5 km zit"] }),
-    za({ zone: "lang", km: 8, kind: "Langere duurloop", title: "8 km, laatste km vlotter", goal: "Sterk eindigen", blocks: ["7 km rustig op 7:10–7:50/km", "Laatste km rond 6:30/km als het lekker gaat", "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak"] }),
+    ma({ zone: "doel", km: 5, kind: "Doeltempo", title: "3× 1 km op 6:00", goal: "Ervaren hoe 5 km onder de 30 voelt", blocks: ["1 km rustig inlopen", "3× 1 km op 6:00/km, met 2,5 min rustig joggen ertussen", "Dit is precies je 5 km-doeltempo", "Rustig uitlopen tot je op 5 km zit"] }),
+    za({ zone: "lang", km: 8, kind: "Langere duurloop", title: "8 km, laatste km vlotter", goal: "Sterk eindigen", blocks: ["7 km rustig op 7:10–7:50/km", "Laatste km rond 6:30/km als het lekker gaat", "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak"] }),
   ]},
   { week: 23, dates: "15–21 feb", phase: "Fase 7 · Sneller op 5 km", recovery: true, sessions: [
     ma({ zone: "herstel", km: 3, kind: "Heel rustig", title: "Rustige week", goal: "Opladen voor de laatste fase", blocks: ["3 km heel rustig, langzamer dan 7:45/km"] }),
@@ -350,10 +350,10 @@ const PLAN = [
   ]},
   { week: 24, dates: "22–28 feb", phase: "Fase 8 · Scherp naar je 5 km", sessions: [
     ma({ zone: "interval", km: 5, kind: "Speels & snel", title: "5× 2 min vlot", goal: "Scherper worden", blocks: ["1 km rustig inlopen", "5× 2 min op 5:50–6:05/km, met 2 min rustig joggen ertussen", "Rustig uitlopen tot je op 5 km zit"] }),
-    za({ zone: "lang", km: 9, kind: "Langere duurloop", title: "9 km rustig", goal: "Langste loop van je winterblok", blocks: ["9 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd, dat is slim en niet zwak"] }),
+    za({ zone: "lang", km: 9, kind: "Langere duurloop", title: "9 km rustig", goal: "Langste loop van je winterblok", blocks: ["9 km rustig op 7:10–7:50/km", "Knieën die zeuren? Stoppen mag altijd: dat is slim, niet zwak"] }),
   ]},
   { week: 25, dates: "1–7 mrt", phase: "Fase 8 · Scherp naar je 5 km", sessions: [
-    ma({ zone: "doel", km: 5, kind: "Doeltempo", title: "2× 1,5 km op 6:00", goal: "Je testloop-ritme", blocks: ["1 km rustig inlopen", "2× 1,5 km op 6:00/km, met 3 min rustig joggen ertussen", "Rustig uitlopen tot je op 5 km zit"] }),
+    ma({ zone: "doel", km: 5, kind: "Doeltempo", title: "2× 1,5 km op 6:00", goal: "Het ritme van je testloop", blocks: ["1 km rustig inlopen", "2× 1,5 km op 6:00/km, met 3 min rustig joggen ertussen", "Rustig uitlopen tot je op 5 km zit"] }),
     za({ zone: "duur", km: 6, kind: "Rustige duurloop", title: "6 km + 3 versnellingen", goal: "Fris naar je testweek", blocks: ["6 km rustig op 6:55–7:35/km", "3× 100 m soepel versnellen op gras, geen sprint"] }),
   ]},
   { week: 26, dates: "8–14 mrt", phase: "Fase 8 · Scherp naar je 5 km", finish: true, raceLabel: "⏱️ Testloop · 5 km", raceSub: "5 km testloop · onder de 30?", sessions: [
